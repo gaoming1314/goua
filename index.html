@@ -26,15 +26,15 @@
   <div class="box">
     <h1><span class="dot"></span>狗A看板</h1>
     <p class="sub" id="status">正在检测线路并跳转…</p>
-    <a class="btn" id="btn" href="https://36916fa2.r18.vip.cpolar.cn">打开看板</a>
-    <div class="ts">跳转目标更新于 2026-12-24 19:46</div>
+    <a class="btn" id="btn" href="https://7e13e4fb.r22.cpolar.top">打开看板</a>
+    <div class="ts">跳转目标更新于 2026-12-25 10:44</div>
   </div>
 <script>
 // 2026-12-24: 不再无条件秒跳。cpolar 免费隧道偶发瞬时 502/连接重置,
 // 先跨域探测 /_corsping 确认端到端可达再跳转, 失败自动退避重试 3 次,
 // 仍不通则停在入口页给出手动重试按钮(隧道通常 1~2 分钟自愈)。
 (async function(){
-  var target="https://36916fa2.r18.vip.cpolar.cn".replace(/\/$/,""), st=document.getElementById("status");
+  var target="https://7e13e4fb.r22.cpolar.top".replace(/\/$/,""), st=document.getElementById("status");
   for(var i=0;i<3;i++){
     try{
       var c=new AbortController(), t=setTimeout(function(){c.abort()},5000);
